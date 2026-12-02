@@ -1,0 +1,6 @@
+.DS_Store
+*.o
+*.app/
+*.dSYM/
+moc_*.cpp
+moc_predefs.h
